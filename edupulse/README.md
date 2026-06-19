@@ -2,7 +2,7 @@
 
 A full-stack web application for managing college events, built with **React + FastAPI + SQLite**. Supports two roles — Students and Admins — with JWT-based authentication.
 
-> **Team:** Muneeb, Vrishab  
+> 
 > **Domain:** Software Engineering · Event Management · AI-Assisted Web Applications  
 > **SDG Alignment:** SDG 9 — Industry, Innovation and Infrastructure
 
